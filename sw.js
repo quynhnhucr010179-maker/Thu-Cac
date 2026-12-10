@@ -1,4 +1,4 @@
-const CACHE_NAME="thuca-reader-reference-v2";
+const CACHE_NAME="thuca-comics-v1";
 const CORE_FILES=[
  "./",
  "./index.html",
