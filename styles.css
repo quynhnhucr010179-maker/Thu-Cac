@@ -1668,3 +1668,47 @@ body:has(.tc-reader) .view{width:100%;max-width:none;margin:0;padding:0;min-heig
  .tc-reader__toolbar button span{font-size:9px}
  .tc-font-step{min-width:54px;padding:9px 10px}
 }
+
+/* THƯ CÁ — comic library */
+.comic-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px 34px;margin:0 0 22px;border-radius:24px;background:linear-gradient(120deg,#e7f4ff,#f4fbff 60%,#e1f3f5);border:1px solid #cfe6f4}
+.comic-heading .page-title{margin:8px 0;font:clamp(30px,4vw,48px)/1.12 Georgia,serif;color:#174d70}
+.comic-heading .page-desc{max-width:650px;margin:0;color:#52718a}
+.comic-mark{font:42px Georgia,serif;color:#3c91b5;letter-spacing:5px;white-space:nowrap}
+.comic-toolbar{display:flex;gap:12px;margin:22px 0}
+.comic-toolbar input{flex:1;min-width:0}
+.comic-toolbar input,.comic-toolbar select{border:1px solid #d3e3ed;background:#fff;border-radius:12px;padding:12px 14px;color:#23465e}
+.comic-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.comic-card{min-width:0;overflow:hidden;border:1px solid #dce8ee;border-radius:17px;background:#fff;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.comic-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #164d6a18}
+.comic-cover{position:relative;aspect-ratio:3/4;overflow:hidden;background:linear-gradient(145deg,#d6eff8,#b7d9e7 55%,#e7f2ec);display:grid;place-items:center}
+.comic-cover img{width:100%;height:100%;object-fit:cover}
+.comic-cover-placeholder{display:grid;gap:8px;text-align:center;color:#3c7895}
+.comic-cover-placeholder span{font-size:10px;letter-spacing:3px}
+.comic-cover-placeholder b{font:52px Georgia,serif}
+.comic-page-count{position:absolute;right:10px;bottom:10px;padding:6px 9px;border-radius:20px;background:#0e365dcc;color:white;font-size:10px}
+.comic-card-copy{padding:13px 14px 16px}
+.comic-status{font-size:9px;letter-spacing:1px;text-transform:uppercase;color:#3d8c86}
+.comic-card-copy h3{font:17px/1.35 Georgia,serif;color:#24465c;margin:7px 0}
+.comic-card-copy p,.comic-card-copy small{display:block;margin:4px 0;color:#78909d;font-size:11px;line-height:1.5}
+.comic-empty{text-align:center;padding:55px 20px;border:1px dashed #b8d5e2;border-radius:20px;background:#f8fcfe}
+.comic-empty-art{font:64px Georgia,serif;color:#8dbbca}
+.comic-empty h2{font:26px Georgia,serif;color:#315c72}
+.comic-empty p{color:#718c9a;font-size:13px}
+.comic-reader{max-width:920px;margin:0 auto;background:#122a39;border-radius:18px;overflow:hidden}
+.comic-reader-top,.comic-reader-bottom{position:sticky;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:#17384a;color:#e8f6fb}
+.comic-reader-top{top:0}
+.comic-reader-top>div{min-width:0;text-align:center}
+.comic-reader-top b,.comic-reader-top small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.comic-reader-top b{font:16px Georgia,serif}
+.comic-reader-top small{font-size:10px;color:#a9c8d5;margin-top:4px}
+.comic-reader-bottom{bottom:0;font-size:10px;letter-spacing:1px}
+.comic-reader-pages{display:grid;gap:2px;background:#071a25;min-height:55vh}
+.comic-page{margin:0;text-align:center;background:#071a25}
+.comic-page img{display:block;width:100%;height:auto;max-width:100%;margin:0 auto}
+.comic-page figcaption{padding:7px;color:#9ab4c1;font-size:10px}
+.comic-manage-row{display:flex;align-items:center;gap:13px;padding:12px 0;border-bottom:1px solid #e5ecef}
+.comic-manage-row>img,.comic-mini-cover{width:54px;height:70px;object-fit:cover;border-radius:7px;background:#e4f1f5;display:grid;place-items:center;color:#54849a}
+.comic-manage-row .manage-meta{flex:1;min-width:0}
+.comic-manage-row .manage-meta small{display:block;color:#82939c;font-size:11px;margin-top:4px}
+@media(max-width:900px){.comic-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.comic-heading{padding:22px 19px}.comic-mark{font-size:29px}.comic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.comic-card-copy{padding:10px}.comic-card-copy h3{font-size:15px}.comic-toolbar{gap:8px}.comic-toolbar input,.comic-toolbar select{padding:11px 9px;font-size:12px}.comic-reader{margin:0 -18px;border-radius:0}.comic-reader-top,.comic-reader-bottom{padding:10px 9px}.comic-reader-top .secondary-btn,.comic-reader-bottom .secondary-btn,.comic-reader-bottom .primary-btn{padding:8px;font-size:10px}.comic-reader-bottom span{font-size:8px}}
