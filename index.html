@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#edf6e9">
-  <meta name="description" content="THƯ CÁ — Không gian đọc truyện, xem video và lưu giữ những câu chuyện yêu thích.">
-  <title>THƯ CÁ — Thư viện truyện & video</title>
+  <meta name="description" content="THƯ CÁ — Không gian đọc truyện chữ và truyện tranh yêu thích.">
+  <title>THƯ CÁ — Thư viện truyện & truyện tranh</title>
   <link rel="icon" type="image/svg+xml" href="./assets/thu-ca-mark.svg">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css?v=20261127-reader-reference-v2">
+  <link rel="stylesheet" href="./styles.css?v=20261210-comics-v1">
 </head>
 <body>
   <aside id="sidebar" hidden><button id="open-admin" type="button">Quản trị</button></aside>
@@ -21,7 +21,7 @@
         <nav class="ocean-topnav" aria-label="Điều hướng chính">
           <a href="#home" data-go="home" class="active">Khám phá</a>
           <a href="#stories" data-go="stories">Truyện</a>
-          <a href="#videos" data-go="videos">Video</a>
+          <a href="#comics" data-go="comics">Truyện tranh</a>
           <a href="#shelf" data-go="shelf">Cá nhân</a>
           <a href="#admin" data-go="admin">Cài đặt</a>
         </nav>
@@ -38,16 +38,16 @@
   <nav class="mobile-bottom-nav" aria-label="Điều hướng">
     <a href="#home" data-nav="home" class="active"><span>⌂</span><small>Khám phá</small></a>
     <a href="#stories" data-nav="stories"><span>▤</span><small>Truyện</small></a>
-    <a href="#videos" data-nav="videos"><span>▷</span><small>Video</small></a>
+    <a href="#comics" data-nav="comics"><span>▧</span><small>Truyện tranh</small></a>
     <a href="#shelf" data-nav="shelf"><span>♡</span><small>Tủ sách</small></a>
     <a href="#admin" data-nav="admin" data-admin-tab="translation"><span>⚙</span><small>Cài đặt</small></a>
   </nav>
   <div id="modal-root"></div>
   <div id="toast-root" class="toast-root" aria-live="polite"></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
-  <script src="./supabase-config.js?v=20261127-reader-refresh-v1" defer></script>
-  <script src="./cloud-sync.js?v=20261127-reader-reference-v2" defer></script>
-  <script src="./app.js?v=20261127-reader-reference-v2" defer></script>
+  <script src="./supabase-config.js?v=20261210-comics-v1" defer></script>
+  <script src="./cloud-sync.js?v=20261210-comics-v1" defer></script>
+  <script src="./app.js?v=20261210-comics-v1" defer></script>
   <script>if ("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script>
 </body>
 </html>
